@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Results Summary</title>
+  </head>
+
+  <style>
+    :root {
+      --primary-blue: #4e21ff;
+      --primary-gradient: linear-gradient(#6943ff, #2f2ce9);
+      --circle-gradient: linear-gradient(#4e212100, #2421ca00);
+      --neutral-white: #ffffff;
+      --neutral-pale-blue: #ebf1ff;
+
+      --red: #ff5757;
+      --yellow: #ffb833;
+      --green: #00bd91;
+      --blue: #1125d4;
+    }
+
+    body {
+      background-color: var(--neutral-pale-blue);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: white;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 700px;
+      border-radius: 32px;
+      box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    .result-panel {
+      background: var(--primary-gradient);
+      color: white;
+      padding: 40px;
+      text-align: center;
+      border-radius: 0 0 32px 32px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .result-panel .title {
+      color: #c8c7ff;
+      font-size: 1.2rem;
+    }
+
+    .score-circle {
+      background: linear-gradient(#4d21c9, rgba(37, 33, 201, 0));
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .score-big {
+      font-size: 3.5rem;
+      font-weight: 800;
+    }
+
+    .score-total {
+      color: #8173ff;
+      font-size: 0.9rem;
+    }
+
+    .result-text h3 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .result-text p {
+      color: #c8c7ff;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      max-width: 200px;
+    }
+
+    .summary-panel {
+      padding: 40px;
+      flex: 1;
+    }
+
+    .summary-title {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      color: #303b5a;
+    }
+
+    .stats-container {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .stat-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+    .reaction {
+      background-color: hsla(0, 100%, 67%, 0.1);
+      color: var(--red);
+    }
+    .memory {
+      background-color: hsla(39, 100%, 56%, 0.1);
+      color: var(--yellow);
+    }
+    .verbal {
+      background-color: hsla(166, 100%, 37%, 0.1);
+      color: var(--green);
+    }
+    .visual {
+      background-color: hsla(234, 85%, 45%, 0.1);
+      color: var(--blue);
+    }
+
+    .value {
+      color: #303b5a;
+    }
+    .value strong {
+      color: black;
+    }
+
+    .btn-continue {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      border-radius: 30px;
+      background-color: #303b5a;
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+    
+    }
+
+    .btn-continue:hover {
+      background: var(--primary-gradient);
+    }
+
+    @media (min-width: 600px) {
+      .card {
+        flex-direction: row;
+      }
+      .result-panel {
+        border-radius: 32px;
+      }
+    }</style
+  
+
+  <body>
+   <main class="card">
+  <section class="result-panel">
+        <h2 class="title">Your Result</h2>
+        <div class="score-circle">
+          <span class="score-big">76</span>
+          <span class="score-total">of 100</span>
+        </div>
+        <div class="result-text">
+          <h3>Great</h3>
+          <p>
+            You scored higher than 65% of the people who have taken these tests.
+          </p>
+        </div>
+      </section>
+
+      <section class="summary-panel">
+        <h2 class="summary-title">Summary</h2>
+
+        <div class="stats-container">
+          <div class="stat-item reaction">
+            <span class="label">⚡ Reaction</span>
+            <span class="value"><strong>80</strong> / 100</span>
+          </div>
+          <div class="stat-item memory">
+            <span class="label">🧠 Memory</span>
+            <span class="value"><strong>92</strong> / 100</span>
+          </div>
+          <div class="stat-item verbal">
+            <span class="label">💬 Verbal</span>
+            <span class="value"><strong>61</strong> / 100</span>
+          </div>
+          <div class="stat-item visual">
+            <span class="label">👁 Visual</span>
+            <span class="value"><strong>73</strong> / 100</span>
+          </div>
+        </div>
+
+        <button class="btn-continue">Continue</button>
+      </section>
+    </main>
+  </body>
+</html>
